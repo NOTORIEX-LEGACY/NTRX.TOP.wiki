@@ -1,0 +1,3 @@
+- apply for Adsense
+- add more posts!
+- provide more updates!
